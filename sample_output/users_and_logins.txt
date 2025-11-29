@@ -1,0 +1,14 @@
+=== Local Users (/etc/passwd) ===
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+ubuntu:x:1000:1000:Ubuntu:/home/ubuntu:/bin/bash
+
+=== Current Logged-in Users (who) ===
+ubuntu   pts/0        2025-11-29 14:22 (10.0.0.5)
+
+=== Recent Logins (last -n 20) ===
+ubuntu   pts/0        10.0.0.5         Fri Nov 29 14:22   still logged in
+ubuntu   pts/0        10.0.0.5         Fri Nov 29 10:05 - 12:30  (02:25)
+reboot   system boot  5.15.0-88-generic Tue Nov 26 14:09   still running

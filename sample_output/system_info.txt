@@ -1,0 +1,14 @@
+System Information
+======================
+Hostname: ubuntu-server
+OS Platform: Linux-5.15.0-88-generic-x86_64-with-glibc2.35
+Kernel: 5.15.0-88-generic
+Current Time: 2025-11-29T18:30:00+00:00
+Uptime: 3 days, 4:21:07
+
+Disk Usage (df -h)
+-------------------
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        50G   12G   36G  25% /
+tmpfs           3.9G     0  3.9G   0% /dev/shm
+/dev/sda2       200G   80G  110G  42% /home

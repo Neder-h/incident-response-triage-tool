@@ -1,0 +1,5 @@
+=== Last 500 lines of /var/log/auth.log ===
+Nov 29 14:22:01 ubuntu-server sshd[1230]: Accepted publickey for ubuntu from 10.0.0.5 port 54321 ssh2
+Nov 29 14:22:01 ubuntu-server sshd[1230]: pam_unix(sshd:session): session opened for user ubuntu by (uid=0)
+Nov 29 18:00:01 ubuntu-server CRON[4500]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 29 18:00:01 ubuntu-server CRON[4500]: pam_unix(cron:session): session closed for user root

@@ -1,0 +1,4 @@
+=== Last 500 lines of /var/log/syslog ===
+Nov 29 18:00:01 ubuntu-server systemd[1]: Started Daily apt download activities.
+Nov 29 18:05:00 ubuntu-server kernel: [123456.789012] eth0: link up
+Nov 29 18:10:00 ubuntu-server systemd[1]: Reloading.

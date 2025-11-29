@@ -1,0 +1,7 @@
+=== Process List (ps aux) ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1 169436 12280 ?        Ss   Nov26   0:05 /sbin/init
+root           2  0.0  0.0      0     0 ?        S    Nov26   0:00 [kthreadd]
+root         550  0.0  0.2  72312 19200 ?        Ss   Nov26   0:01 /usr/sbin/sshd -D
+ubuntu      1234  0.1  0.5 123456 45000 pts/0    Ss+  14:22   0:02 -bash
+ubuntu      5678  0.0  0.1  12340  8000 pts/0    R+   18:30   0:00 ps aux

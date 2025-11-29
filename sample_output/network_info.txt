@@ -1,0 +1,13 @@
+=== Listening Ports & Connections (ss -tulnp) ===
+Netid  State   Recv-Q  Send-Q   Local Address:Port   Peer Address:Port  Process
+tcp    LISTEN  0       128      0.0.0.0:22           0.0.0.0:*          users:(("sshd",pid=550,fd=3))
+tcp    LISTEN  0       128      127.0.0.1:5432       0.0.0.0:*          users:(("postgres",pid=900,fd=5))
+udp    UNCONN  0       0        127.0.0.53:53        0.0.0.0:*          users:(("systemd-resolve",pid=400,fd=12))
+
+=== Routing Table (ip route) ===
+default via 10.0.0.1 dev eth0 proto dhcp metric 100
+10.0.0.0/24 dev eth0 proto kernel scope link src 10.0.0.10 metric 100
+
+=== ARP Table (ip neigh) ===
+10.0.0.1 dev eth0 lladdr aa:bb:cc:dd:ee:ff REACHABLE
+10.0.0.5 dev eth0 lladdr 11:22:33:44:55:66 STALE
